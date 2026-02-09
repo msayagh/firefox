@@ -274,6 +274,7 @@ module.exports = {
     "stylelint-plugin-mozilla/no-base-design-tokens": true,
     "stylelint-plugin-mozilla/use-design-tokens": true,
     "stylelint-plugin-mozilla/no-non-semantic-token-usage": true,
+    "stylelint-plugin-mozilla/no-motion-without-reduced-motion": true,
   },
 
   overrides: [
