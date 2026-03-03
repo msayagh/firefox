@@ -72,7 +72,12 @@ module.exports = {
     ],
 
     "no-descending-specificity": null,
-    "no-duplicate-selectors": null,
+    /* Detects duplicate selectors within the same at-rule scope to prevent
+     * redundant and conflicting CSS rules. Selectors are normalized for
+     * whitespace and order before comparison. Duplicates across different
+     * at-rule contexts (e.g. @media, @supports) are allowed as these are
+     * often intentional cascade overrides. */
+    "no-duplicate-selectors": true,
 
     "property-no-unknown": [
       true,
@@ -281,6 +286,9 @@ module.exports = {
       files: "*.scss",
       customSyntax: "postcss-scss",
       extends: "stylelint-config-recommended-scss",
+      rules: {
+        "no-duplicate-selectors": null,
+      },
     },
     {
       files: [
@@ -291,6 +299,7 @@ module.exports = {
       customSyntax: "postcss-scss",
       extends: "stylelint-config-standard-scss",
       rules: {
+        "no-duplicate-selectors": null,
         "@stylistic/color-hex-case": "upper",
         "@stylistic/indentation": 2,
         "@stylistic/no-eol-whitespace": true,
