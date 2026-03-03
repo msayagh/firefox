@@ -292,6 +292,9 @@ module.exports = {
       files: "*.scss",
       customSyntax: "postcss-scss",
       extends: "stylelint-config-recommended-scss",
+      rules: {
+        "scss/selector-no-redundant-nesting-selector": true,
+      },
     },
     {
       files: [
