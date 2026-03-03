@@ -256,6 +256,12 @@ module.exports = {
     ],
     */
 
+    /* Require a newline after commas in selector lists to improve readability.
+     * e.g. instead of `> h3, > p {`, each selector must be on its own line:
+     *   > h3,
+     *   > p { */
+    "@stylistic/selector-list-comma-newline-after": "always",
+
     "selector-pseudo-class-no-unknown": [
       true,
       {
