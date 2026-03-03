@@ -256,6 +256,17 @@ module.exports = {
     ],
     */
 
+    /* Disallow type selectors that qualify an ID selector (e.g. `panel#foo`,
+     * `button#submit`). IDs are already unique, so the type selector is
+     * redundant and increases specificity unnecessarily. Use `#foo` instead.
+     * Class and attribute qualifications are still allowed. */
+    "selector-no-qualifying-type": [
+      true,
+      {
+        ignore: ["attribute", "class"],
+      },
+    ],
+
     "selector-pseudo-class-no-unknown": [
       true,
       {

@@ -426,4 +426,17 @@ module.exports = [
       "tools/tryselect/selectors/chooser/static/style.css",
     ],
   },
+  {
+    name: "rollout-selector-no-qualifying-type",
+    rules: {
+      "selector-no-qualifying-type": null,
+    },
+    files: [
+      "browser/themes/shared/controlcenter/panel.css",
+      "browser/themes/shared/customizableui/panelUI-shared.css",
+      "browser/themes/shared/places/editBookmark.css",
+      "browser/themes/shared/preferences/preferences.css",
+      "browser/themes/shared/setDesktopBackground.css",
+    ],
+  },
 ];
